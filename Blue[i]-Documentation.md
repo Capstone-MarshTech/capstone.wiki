@@ -12,5 +12,5 @@ Claims insight is an enhanced analytics platform designed to help clients get a 
 * Client, Product Line, Policy Year filter capability
 
 ## Tech stack
-
+MERN
 # Documentation
