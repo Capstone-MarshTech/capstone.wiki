@@ -47,12 +47,17 @@ MERN
 6. APIs: Express.js
 7. Hosting: AWS
 8. Version Control: Git
+9.Vite as a "development environment
+10.modern ES modules.(ESNext)
+11.Redux Toolkit 
+
+
 
 **Additional Notes such as assumptions or Constraints**
 
-1. **Data security and privacy considerations.**
-2. **Performance expectations (e.g., response times for data queries).**
-3. **Integration with existing systems or databases.**
-4. **Regulatory compliance requirements (if applicable).**
-5. **Project timeline and milestones.**
+1. **Data security and privacy considerations. **
+2. **Performance expectations (e.g., response times for data queries). **
+3. **Integration with existing systems or databases. **
+4. **Regulatory compliance requirements (if applicable) **
+5. **Project timeline and milestones. **
 
