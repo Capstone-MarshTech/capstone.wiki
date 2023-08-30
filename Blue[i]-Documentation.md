@@ -47,7 +47,7 @@ MERN
 5. State Management: Redux
 6. APIs: Express.js
 7. Hosting: 
-8. Version Control: Git
+8. Version Control: Git and Project management tool-Git project.
 9.Vite as a "development environment
 10.modern ES modules.(ESNext)
 11.Redux Toolkit 
@@ -55,7 +55,8 @@ MERN
 13.Axios
 14.Recharts library 
 15.DataGrid for rendering the table
-16.Project management tool-Git project 
+
+
 
 
 
@@ -67,3 +68,5 @@ MERN
 4. Regulatory compliance requirements (if applicable). 
 5. Project timeline and milestones. 
 
+
+***
