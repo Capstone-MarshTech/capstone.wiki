@@ -16,6 +16,7 @@ MERN
 
 
 # Documentation
+
 **App Objectives**
 
 * The Blue [i] Claims Dashboard is an enhanced analytics platform aimed at helping clients gain insights into their claims management programs. Its primary objectives are:
@@ -26,11 +27,11 @@ MERN
 
 **User Stories**
 
-* As an insurance manager, I want to view the number of open, closed, and zero-value claims by policy.
-* As a financial analyst, I want to analyze the total incurred claims by policy year.
-* As a claims adjuster, I want to see the total incurred against the number of claims by loss band.
-* As an executive, I want to compare the largest claim against the average cost per claim by loss band.
-* As a user, I want the ability to filter data by client, product line, and policy year.
+* As an insurance manager, I want to view the number of open, closed, and zero-value Claims by Policy Year via both graph and table view.
+* As an insurance manager, I want to analyze the total incurred claims by policy year via both graph and table view.
+* As an insurance manager I want to see the total incurred against the number of claims by loss band via both graph and table view.
+* As an insurance manager, I want to compare the largest claim against the average cost per claim by loss band via both graph and table view.
+* As an insurance manager, I want the ability to filter data by client, product line, and policy year.
 
 
 **App UX/UI Prototype**
@@ -45,19 +46,24 @@ MERN
 4. UI Framework: Material-UI
 5. State Management: Redux
 6. APIs: Express.js
-7. Hosting: AWS
+7. Hosting: 
 8. Version Control: Git
 9.Vite as a "development environment
 10.modern ES modules.(ESNext)
 11.Redux Toolkit 
+12.Media Query for Responsive Design
+13.Axios
+14.Recharts library 
+15.DataGrid for rendering the table
+16.Project management tool-Git project 
 
 
 
 **Additional Notes such as assumptions or Constraints**
 
-1. **Data security and privacy considerations. **
-2. **Performance expectations (e.g., response times for data queries). **
-3. **Integration with existing systems or databases. **
-4. **Regulatory compliance requirements (if applicable) **
-5. **Project timeline and milestones. **
+1. Data security and privacy considerations. 
+2. Performance expectations (e.g., response times for data queries). 
+3. Integration with existing systems or databases. 
+4. Regulatory compliance requirements (if applicable). 
+5. Project timeline and milestones. 
 
